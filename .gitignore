@@ -1,0 +1,25 @@
+# Binaries & build artifacts
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# Logs & local evaluation data
+/logs/
+/elo_eval/
+/tournaments/
+/third_party/
+
+# OS / Editor
+.DS_Store
+
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local config
+anchors.json

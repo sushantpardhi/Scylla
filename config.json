@@ -1,0 +1,175 @@
+{
+    "resign": {
+        "move_count": 3,
+        "score": 600,
+        "twosided": true,
+        "enabled": true
+    },
+    "draw": {
+        "move_number": 40,
+        "move_count": 8,
+        "score": 10,
+        "enabled": true
+    },
+    "maxmoves": {
+        "move_count": 250,
+        "enabled": true
+    },
+    "tb_adjudication": {
+        "syzygy_dirs": "",
+        "max_pieces": 0,
+        "ignore_50_move_rule": false,
+        "enabled": false
+    },
+    "opening": {
+        "file": "elo_eval/books/UHO_Lichess_4852_v1.epd",
+        "format": 0,
+        "order": 0,
+        "plies": -1,
+        "start": 1
+    },
+    "pgn": {
+        "additional_lines_rgx": [],
+        "event_name": "Fastchess Tournament",
+        "site": "?",
+        "file": "elo_eval/phase2/probe_patricia4.pgn",
+        "notation": 0,
+        "append_file": true,
+        "track_nodes": false,
+        "track_seldepth": false,
+        "track_nps": false,
+        "track_hashfull": false,
+        "track_tbhits": false,
+        "track_timeleft": false,
+        "track_latency": false,
+        "track_pv": false,
+        "min": false,
+        "crc": false
+    },
+    "epd": {
+        "file": "",
+        "append_file": true
+    },
+    "sprt": {
+        "alpha": 0.0,
+        "beta": 0.0,
+        "elo0": 0.0,
+        "elo1": 0.0,
+        "model": "normalized",
+        "enabled": false
+    },
+    "config_name": "config.json",
+    "output": 0,
+    "seed": 17789093958249389293,
+    "variant": 0,
+    "type": 0,
+    "gauntlet_seeds": 1,
+    "ratinginterval": 10,
+    "scoreinterval": 1,
+    "wait": 0,
+    "autosaveinterval": 20,
+    "games": 2,
+    "rounds": 20,
+    "concurrency": 8,
+    "force_concurrency": false,
+    "recover": true,
+    "noswap": false,
+    "reverse": false,
+    "report_penta": true,
+    "affinity": false,
+    "check_mate_pvs": false,
+    "show_latency": false,
+    "log": {
+        "file": "elo_eval/phase2/probe_patricia4.log",
+        "level": 3,
+        "append_file": true,
+        "compress": false,
+        "realtime": true,
+        "engine_coms": false
+    },
+    "engines": [
+        {
+            "name": "Scylla_Prod",
+            "dir": "",
+            "cmd": "./bin/scylla",
+            "args": "",
+            "restart": false,
+            "options": [
+                [
+                    "UseNNUE",
+                    "true"
+                ],
+                [
+                    "OwnBook",
+                    "false"
+                ],
+                [
+                    "Move Overhead",
+                    "25"
+                ],
+                [
+                    "Hash",
+                    "64"
+                ],
+                [
+                    "Threads",
+                    "1"
+                ]
+            ],
+            "limit": {
+                "tc": {
+                    "increment": 100,
+                    "fixed_time": 0,
+                    "time": 10000,
+                    "moves": 0,
+                    "timemargin": 0
+                },
+                "nodes": 0,
+                "plies": 0
+            },
+            "variant": 0
+        },
+        {
+            "name": "Patricia 4.0",
+            "dir": "",
+            "cmd": "/Users/sushantpardhi/Desktop/Scylla/elo_eval/engines/patricia-4",
+            "args": "",
+            "restart": false,
+            "options": [
+                [
+                    "Hash",
+                    "64"
+                ],
+                [
+                    "Threads",
+                    "1"
+                ]
+            ],
+            "limit": {
+                "tc": {
+                    "increment": 100,
+                    "fixed_time": 0,
+                    "time": 10000,
+                    "moves": 0,
+                    "timemargin": 0
+                },
+                "nodes": 0,
+                "plies": 0
+            },
+            "variant": 0
+        }
+    ],
+    "stats": {
+        "Scylla_Prod vs Patricia 4.0": {
+            "wins": 8,
+            "losses": 5,
+            "draws": 5,
+            "penta_WW": 0,
+            "penta_WD": 5,
+            "penta_WL": 3,
+            "penta_DD": 0,
+            "penta_LD": 0,
+            "penta_LL": 1
+        }
+    }
+}

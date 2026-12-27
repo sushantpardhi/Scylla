@@ -1,0 +1,22 @@
+[
+  { "name": "SF_15_2800", "cmd": "./bin/stockfish-15", "elo": 2800, "options": { "UCI_LimitStrength": "true", "UCI_Elo": "2800" } },
+  { "name": "SF_15_3000", "cmd": "./bin/stockfish-15", "elo": 3000, "options": { "UCI_LimitStrength": "true", "UCI_Elo": "3000" } },
+  { "name": "SF_15_3190", "cmd": "./bin/stockfish-15", "elo": 3190, "options": { "UCI_LimitStrength": "true", "UCI_Elo": "3190" } },
+  { "name": "SF_15_Full", "cmd": "./bin/stockfish-15", "elo": 3550 },
+
+  { "name": "Berserk_11", "cmd": "./bin/berserk-11", "elo": 3400 },
+  { "name": "Berserk_12", "cmd": "./bin/berserk-12", "elo": 3480 },
+  { "name": "Berserk_13", "cmd": "./bin/berserk-13", "elo": 3550 },
+
+  { "name": "Ethereal_12", "cmd": "./bin/ethereal-12", "elo": 3250 },
+  { "name": "Ethereal_13", "cmd": "./bin/ethereal-13", "elo": 3400 },
+  { "name": "Ethereal_14", "cmd": "./bin/ethereal-14", "elo": 3500 },
+
+  { "name": "Koivisto_7", "cmd": "./bin/koivisto-7", "elo": 3250 },
+  { "name": "Koivisto_8", "cmd": "./bin/koivisto-8", "elo": 3400 },
+  { "name": "Koivisto_9", "cmd": "./bin/koivisto-9", "elo": 3480 },
+
+  { "name": "RubiChess_2022", "cmd": "./bin/rubichess-2022", "elo": 3300 },
+  { "name": "RubiChess_2023", "cmd": "./bin/rubichess-2023", "elo": 3450 },
+  { "name": "RubiChess_2024", "cmd": "./bin/rubichess-2024", "elo": 3520 }
+]

@@ -1,0 +1,8 @@
+{
+  "file": "prod.nnue",
+  "source": "v3_retrained.nnue",
+  "sha256": "244b84a02f12c193f5caf00c7edd09722975ec43204945ade3b3fa841974ec31",
+  "size_bytes": 6308940,
+  "promoted_at": "2026-12-27T14:52:00Z",
+  "elo_note": "v3-retrained: 3443 +/- 44 Ordo (+43 vs previous champion 3400, +18.15 direct SPRT)"
+}

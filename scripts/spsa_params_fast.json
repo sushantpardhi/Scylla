@@ -1,0 +1,16 @@
+{
+  "RFPMargin":          {"value": 75,    "min": 40,   "max": 140,   "c_end": 8.0,   "r_end": 0.06},
+  "RFPImprovingMargin": {"value": 60,    "min": 30,   "max": 120,   "c_end": 8.0,   "r_end": 0.06},
+  "NMPBaseR":           {"value": 3,     "min": 2,    "max": 5,     "c_end": 0.5,   "r_end": 0.06},
+  "NMPEvalDiv":         {"value": 200,   "min": 100,  "max": 350,   "c_end": 20.0,  "r_end": 0.06},
+  "ProbCutMargin":      {"value": 200,   "min": 100,  "max": 350,   "c_end": 20.0,  "r_end": 0.06},
+  "FutilityBase":       {"value": 100,   "min": 30,   "max": 220,   "c_end": 15.0,  "r_end": 0.06},
+  "FutilityDepth":      {"value": 100,   "min": 40,   "max": 200,   "c_end": 15.0,  "r_end": 0.06},
+  "LMRQuietDiv":        {"value": 16384, "min": 6144, "max": 32768, "c_end": 1024,  "r_end": 0.06},
+  "LMRCapDiv":          {"value": 8192,  "min": 2048, "max": 20480, "c_end": 768,   "r_end": 0.06},
+  "SEECapMargin":       {"value": 110,   "min": 40,   "max": 200,   "c_end": 12.0,  "r_end": 0.06},
+  "SEEQuietMargin":     {"value": 80,    "min": 30,   "max": 160,   "c_end": 10.0,  "r_end": 0.06},
+  "HistPruneMargin":    {"value": 2048,  "min": 512,  "max": 6144,  "c_end": 256,   "r_end": 0.06},
+  "AspDelta":           {"value": 25,    "min": 10,   "max": 60,    "c_end": 4.0,   "r_end": 0.06},
+  "QDeltaMargin":       {"value": 200,   "min": 80,   "max": 400,   "c_end": 20.0,  "r_end": 0.06}
+}
